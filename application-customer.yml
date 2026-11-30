@@ -1,0 +1,41 @@
+spring:
+  application:
+    name: "ms-customer"
+  profiles:
+    active: "test"
+  config:
+    import: "configserver:http://localhost:9999/"
+  cloud:
+    discovery:
+      enabled: true
+    config:
+      enabled: true
+  datasource:
+    url: "jdbc:h2:mem:customerdb"
+  h2:
+    console:
+      enabled: true
+  jpa:
+    show-sql: true
+
+server:
+  port: 8000
+
+eureka:
+  client:
+    enabled: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+
+build:
+  version: "1.0.1"
+
+customers:
+  message: "welcome to iteam cash"
+  contactDetails:
+    name: "oumaima"
+    mail: "louatioumaima123@gmail.com"
+  onCallSupport:
+    - "25421917"

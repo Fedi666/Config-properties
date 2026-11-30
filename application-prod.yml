@@ -1,0 +1,9 @@
+build:
+  version: "2.0"
+customers:
+  message: "welcome to iteam cash test host local  prod api"
+  contactDetails:
+    name: "azert"
+    mail: "loddfgtieya123@gmail.com"
+  onCallSupport:
+    -(216) 55421123

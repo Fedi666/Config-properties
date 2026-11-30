@@ -1,0 +1,9 @@
+build:
+  version: "3.0"
+customers:
+  message: "welcome to iteam cash  host test qa api"
+  contactDetails:
+    name: "eya"
+    mail: "louatieya123@gmail.com"
+  onCallSupport:
+    -(216) 25421123
